@@ -2,6 +2,12 @@
 
 A real-time object detection system that uses your webcam to identify and label objects using the YOLOv5 model accelerated with Intel OpenVINO.
 
+## About the author
+
+Hola — soy Antonio, estudiante de segundo año de Ingeniería en Sistemas. Construí este proyecto para aprender cómo optimizar modelos de detección en dispositivos con recursos limitados y para experimentar con OpenVINO en hardware real.
+
+![screenshot-placeholder](./assets/screenshot-placeholder.png)
+
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
 ![OpenVINO](https://img.shields.io/badge/OpenVINO-Inference-purple)
 ![YOLOv5](https://img.shields.io/badge/YOLOv5-ONNX-green)
