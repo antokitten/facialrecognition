@@ -5,7 +5,7 @@ A real-time object detection system that uses your webcam to identify and label 
 ## About the author
 
 Construí este proyecto para aprender cómo optimizar modelos de detección en dispositivos con recursos limitados y para experimentar con OpenVINO en hardware real.
-# Modelos de IA fueron usados para ayudar a construir este proyecto.
+### Modelos de IA fueron usados para ayudar a construir este proyecto.
 
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
